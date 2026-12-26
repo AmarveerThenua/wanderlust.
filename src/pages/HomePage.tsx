@@ -1,9 +1,11 @@
+import Footer from "../components/common/Footer";
 import BottomSection from "../components/homePage/BottomSection";
 import Form1 from "../components/homePage/Form1";
 import Form2 from "../components/homePage/Form2";
 import Navbar from "../components/homePage/Navbar";
 import Section3 from "../components/homePage/Section3";
 import { motion } from "motion/react"
+
 
 const HomePage = () => {
 
@@ -112,6 +114,8 @@ const HomePage = () => {
                 className="section4 p-10">
                 <BottomSection />
             </motion.section>
+
+            <Footer/>
         </div>
     );
 };
